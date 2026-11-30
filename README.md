@@ -3,7 +3,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · advikpandey07</sub></p>
 <h1>Advik Pandey</h1>
-<p>BCA Hons. Research (AI &amp; DS) Student | Aspiring Software Developer | Python • SQL • Web Development | AI &amp; Automation Enthusiast</p>
+<p>BCA (Hons) with Research (AI &amp; DS) Student | Aspiring Software Developer | Python • SQL • Web Development | AI &amp; Automation Enthusiast</p>
 <p><strong>● Building and sharing work in public</strong></p>
 
 ## 📫 Connect With Me
