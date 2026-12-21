@@ -97,7 +97,7 @@
 
 <table width="100%" align="center">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="62%" align="center"><h2>Let’s talk about the next build</h2><p align="center">Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
 </tr>
 </table>
 
