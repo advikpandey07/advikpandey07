@@ -43,31 +43,6 @@
 </picture>
 </p>
 
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=advikpandey07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329931282%3Fu%3D1b10feba0e8240f50d3a84e27225bc0aff2a3e09%26v%3D4&repos=advikpandey07%2Fadvikpandey07&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=advikpandey07&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F329931282%3Fu%3D1b10feba0e8240f50d3a84e27225bc0aff2a3e09%26v%3D4&repos=advikpandey07%2Fadvikpandey07&v=recruiter-projects-1&mode=dark" width="100%" alt="Advik Pandey selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/advikpandey07/advikpandey07">advikpandey07</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/advikpandey07/advikpandey07">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-
-</tr>
-</table>
-
 <h2>Technical toolkit</h2>
 
 <p align="center">
